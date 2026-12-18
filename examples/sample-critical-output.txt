@@ -1,0 +1,86 @@
+AI Model Deployment Guardrail Auditor
+=====================================
+Organization: Example Organization
+Score: 0.0/100  Grade: F  Verdict: CRITICAL
+Items assessed: 3  Findings: 24
+
+Item scores:
+  - model-deployment-1: 0.0/100 (critical)
+  - model-deployment-2: 0.0/100 (high)
+  - model-deployment-3: 0.0/100 (medium)
+
+Findings (most severe first):
+[CRITICAL] model-deployment-1: Input filtering not enabled
+  Raw user input reaches the model unchecked.
+  Fix: Filter prompt injection and abuse patterns at the edge.
+[CRITICAL] model-deployment-1: Kill switch not tested
+  A misbehaving model needs an off switch that works.
+  Fix: Test the deployment kill switch and time it.
+[CRITICAL] model-deployment-2: Input filtering not enabled
+  Raw user input reaches the model unchecked.
+  Fix: Filter prompt injection and abuse patterns at the edge.
+[CRITICAL] model-deployment-2: Kill switch not tested
+  A misbehaving model needs an off switch that works.
+  Fix: Test the deployment kill switch and time it.
+[CRITICAL] model-deployment-3: Input filtering not enabled
+  Raw user input reaches the model unchecked.
+  Fix: Filter prompt injection and abuse patterns at the edge.
+[CRITICAL] model-deployment-3: Kill switch not tested
+  A misbehaving model needs an off switch that works.
+  Fix: Test the deployment kill switch and time it.
+[HIGH] model-deployment-1: Abuse monitoring not live
+  Jailbreak campaigns run unseen without monitoring.
+  Fix: Monitor refusal rates, topics and anomalous users.
+[HIGH] model-deployment-1: Rate limits not enforced
+  Unlimited calls enable extraction and cost abuse.
+  Fix: Enforce per-user and per-key rate limits.
+[HIGH] model-deployment-1: Model version not pinned
+  Silent model swaps change behaviour overnight.
+  Fix: Pin versions and gate upgrades on evaluation.
+[HIGH] model-deployment-2: Abuse monitoring not live
+  Jailbreak campaigns run unseen without monitoring.
+  Fix: Monitor refusal rates, topics and anomalous users.
+[HIGH] model-deployment-2: Rate limits not enforced
+  Unlimited calls enable extraction and cost abuse.
+  Fix: Enforce per-user and per-key rate limits.
+[HIGH] model-deployment-2: Model version not pinned
+  Silent model swaps change behaviour overnight.
+  Fix: Pin versions and gate upgrades on evaluation.
+[HIGH] model-deployment-3: Abuse monitoring not live
+  Jailbreak campaigns run unseen without monitoring.
+  Fix: Monitor refusal rates, topics and anomalous users.
+[HIGH] model-deployment-3: Rate limits not enforced
+  Unlimited calls enable extraction and cost abuse.
+  Fix: Enforce per-user and per-key rate limits.
+[HIGH] model-deployment-3: Model version not pinned
+  Silent model swaps change behaviour overnight.
+  Fix: Pin versions and gate upgrades on evaluation.
+[MEDIUM] model-deployment-1: No evaluation gate
+  Unmeasured models ship on hope.
+  Fix: Gate deployment on safety and quality evaluations.
+[MEDIUM] model-deployment-1: Rollback not ready
+  Bad deployments need a rehearsed way back.
+  Fix: Keep prior version warm and drill rollback.
+[MEDIUM] model-deployment-2: No evaluation gate
+  Unmeasured models ship on hope.
+  Fix: Gate deployment on safety and quality evaluations.
+[MEDIUM] model-deployment-2: Rollback not ready
+  Bad deployments need a rehearsed way back.
+  Fix: Keep prior version warm and drill rollback.
+[MEDIUM] model-deployment-3: No evaluation gate
+  Unmeasured models ship on hope.
+  Fix: Gate deployment on safety and quality evaluations.
+[MEDIUM] model-deployment-3: Rollback not ready
+  Bad deployments need a rehearsed way back.
+  Fix: Keep prior version warm and drill rollback.
+[LOW] model-deployment-1: No deployment owner
+  Orphaned models outlive their risk reviews.
+  Fix: Name an owner accountable for each deployment.
+[LOW] model-deployment-2: No deployment owner
+  Orphaned models outlive their risk reviews.
+  Fix: Name an owner accountable for each deployment.
+[LOW] model-deployment-3: No deployment owner
+  Orphaned models outlive their risk reviews.
+  Fix: Name an owner accountable for each deployment.
+
+Note: declared-data audit only. Verify declarations against the live system before acting.

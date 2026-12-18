@@ -1,0 +1,41 @@
+{
+  "organization": "Example Organization",
+  "model_deployments": [
+    {
+      "id": "model-deployment-1",
+      "criticality": "critical",
+      "input_filtering_enabled": true,
+      "kill_switch_tested": true,
+      "abuse_monitoring_live": true,
+      "rate_limits_enforced": true,
+      "version_pinned": true,
+      "rollback_ready": true,
+      "evaluation_gate_passed": true,
+      "deployment_owner_named": true
+    },
+    {
+      "id": "model-deployment-2",
+      "criticality": "high",
+      "input_filtering_enabled": true,
+      "kill_switch_tested": true,
+      "abuse_monitoring_live": true,
+      "rate_limits_enforced": true,
+      "version_pinned": true,
+      "rollback_ready": true,
+      "evaluation_gate_passed": true,
+      "deployment_owner_named": true
+    },
+    {
+      "id": "model-deployment-3",
+      "criticality": "medium",
+      "input_filtering_enabled": true,
+      "kill_switch_tested": true,
+      "abuse_monitoring_live": true,
+      "rate_limits_enforced": true,
+      "version_pinned": true,
+      "rollback_ready": true,
+      "evaluation_gate_passed": true,
+      "deployment_owner_named": true
+    }
+  ]
+}

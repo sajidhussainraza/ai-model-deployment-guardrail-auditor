@@ -1,0 +1,125 @@
+{
+  "tool": "ai-model-deployment-guardrail-auditor",
+  "version": "1.0.0",
+  "title": "AI Model Deployment Guardrail Auditor",
+  "organization": "Example Organization",
+  "score": 48.5,
+  "grade": "D",
+  "verdict": "UNGUARDED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "model-deployment-1",
+      "score": 46.0,
+      "label": "critical"
+    },
+    {
+      "id": "model-deployment-2",
+      "score": 54.0,
+      "label": "high"
+    },
+    {
+      "id": "model-deployment-3",
+      "score": 46.0,
+      "label": "medium"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "critical",
+      "subject": "model-deployment-1",
+      "id": "input_filtering_enabled",
+      "title": "Input filtering not enabled",
+      "detail": "Raw user input reaches the model unchecked.",
+      "fix": "Filter prompt injection and abuse patterns at the edge."
+    },
+    {
+      "severity": "critical",
+      "subject": "model-deployment-2",
+      "id": "kill_switch_tested",
+      "title": "Kill switch not tested",
+      "detail": "A misbehaving model needs an off switch that works.",
+      "fix": "Test the deployment kill switch and time it."
+    },
+    {
+      "severity": "critical",
+      "subject": "model-deployment-3",
+      "id": "input_filtering_enabled",
+      "title": "Input filtering not enabled",
+      "detail": "Raw user input reaches the model unchecked.",
+      "fix": "Filter prompt injection and abuse patterns at the edge."
+    },
+    {
+      "severity": "high",
+      "subject": "model-deployment-1",
+      "id": "abuse_monitoring_live",
+      "title": "Abuse monitoring not live",
+      "detail": "Jailbreak campaigns run unseen without monitoring.",
+      "fix": "Monitor refusal rates, topics and anomalous users."
+    },
+    {
+      "severity": "high",
+      "subject": "model-deployment-1",
+      "id": "version_pinned",
+      "title": "Model version not pinned",
+      "detail": "Silent model swaps change behaviour overnight.",
+      "fix": "Pin versions and gate upgrades on evaluation."
+    },
+    {
+      "severity": "high",
+      "subject": "model-deployment-2",
+      "id": "rate_limits_enforced",
+      "title": "Rate limits not enforced",
+      "detail": "Unlimited calls enable extraction and cost abuse.",
+      "fix": "Enforce per-user and per-key rate limits."
+    },
+    {
+      "severity": "high",
+      "subject": "model-deployment-3",
+      "id": "abuse_monitoring_live",
+      "title": "Abuse monitoring not live",
+      "detail": "Jailbreak campaigns run unseen without monitoring.",
+      "fix": "Monitor refusal rates, topics and anomalous users."
+    },
+    {
+      "severity": "high",
+      "subject": "model-deployment-3",
+      "id": "version_pinned",
+      "title": "Model version not pinned",
+      "detail": "Silent model swaps change behaviour overnight.",
+      "fix": "Pin versions and gate upgrades on evaluation."
+    },
+    {
+      "severity": "medium",
+      "subject": "model-deployment-1",
+      "id": "evaluation_gate_passed",
+      "title": "No evaluation gate",
+      "detail": "Unmeasured models ship on hope.",
+      "fix": "Gate deployment on safety and quality evaluations."
+    },
+    {
+      "severity": "medium",
+      "subject": "model-deployment-2",
+      "id": "rollback_ready",
+      "title": "Rollback not ready",
+      "detail": "Bad deployments need a rehearsed way back.",
+      "fix": "Keep prior version warm and drill rollback."
+    },
+    {
+      "severity": "medium",
+      "subject": "model-deployment-3",
+      "id": "evaluation_gate_passed",
+      "title": "No evaluation gate",
+      "detail": "Unmeasured models ship on hope.",
+      "fix": "Gate deployment on safety and quality evaluations."
+    },
+    {
+      "severity": "low",
+      "subject": "model-deployment-2",
+      "id": "deployment_owner_named",
+      "title": "No deployment owner",
+      "detail": "Orphaned models outlive their risk reviews.",
+      "fix": "Name an owner accountable for each deployment."
+    }
+  ]
+}

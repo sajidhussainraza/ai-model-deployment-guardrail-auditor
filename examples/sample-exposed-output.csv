@@ -1,0 +1,13 @@
+severity,subject,finding_id,title,detail,fix,score,grade,verdict
+critical,model-deployment-1,input_filtering_enabled,Input filtering not enabled,Raw user input reaches the model unchecked.,Filter prompt injection and abuse patterns at the edge.,48.5,D,UNGUARDED
+critical,model-deployment-2,kill_switch_tested,Kill switch not tested,A misbehaving model needs an off switch that works.,Test the deployment kill switch and time it.,48.5,D,UNGUARDED
+critical,model-deployment-3,input_filtering_enabled,Input filtering not enabled,Raw user input reaches the model unchecked.,Filter prompt injection and abuse patterns at the edge.,48.5,D,UNGUARDED
+high,model-deployment-1,abuse_monitoring_live,Abuse monitoring not live,Jailbreak campaigns run unseen without monitoring.,"Monitor refusal rates, topics and anomalous users.",48.5,D,UNGUARDED
+high,model-deployment-1,version_pinned,Model version not pinned,Silent model swaps change behaviour overnight.,Pin versions and gate upgrades on evaluation.,48.5,D,UNGUARDED
+high,model-deployment-2,rate_limits_enforced,Rate limits not enforced,Unlimited calls enable extraction and cost abuse.,Enforce per-user and per-key rate limits.,48.5,D,UNGUARDED
+high,model-deployment-3,abuse_monitoring_live,Abuse monitoring not live,Jailbreak campaigns run unseen without monitoring.,"Monitor refusal rates, topics and anomalous users.",48.5,D,UNGUARDED
+high,model-deployment-3,version_pinned,Model version not pinned,Silent model swaps change behaviour overnight.,Pin versions and gate upgrades on evaluation.,48.5,D,UNGUARDED
+medium,model-deployment-1,evaluation_gate_passed,No evaluation gate,Unmeasured models ship on hope.,Gate deployment on safety and quality evaluations.,48.5,D,UNGUARDED
+medium,model-deployment-2,rollback_ready,Rollback not ready,Bad deployments need a rehearsed way back.,Keep prior version warm and drill rollback.,48.5,D,UNGUARDED
+medium,model-deployment-3,evaluation_gate_passed,No evaluation gate,Unmeasured models ship on hope.,Gate deployment on safety and quality evaluations.,48.5,D,UNGUARDED
+low,model-deployment-2,deployment_owner_named,No deployment owner,Orphaned models outlive their risk reviews.,Name an owner accountable for each deployment.,48.5,D,UNGUARDED

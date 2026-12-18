@@ -1,0 +1,28 @@
+{
+  "tool": "ai-model-deployment-guardrail-auditor",
+  "version": "1.0.0",
+  "title": "AI Model Deployment Guardrail Auditor",
+  "organization": "Example Organization",
+  "score": 100.0,
+  "grade": "A",
+  "verdict": "HARDENED",
+  "item_count": 3,
+  "details": [
+    {
+      "id": "model-deployment-1",
+      "score": 100.0,
+      "label": "critical"
+    },
+    {
+      "id": "model-deployment-2",
+      "score": 100.0,
+      "label": "high"
+    },
+    {
+      "id": "model-deployment-3",
+      "score": 100.0,
+      "label": "medium"
+    }
+  ],
+  "findings": []
+}
